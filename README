@@ -1,0 +1,16 @@
+This is my Project Directory
+
+Here is a brief summary of what each file is:
+
+solar_wind.csv and labels.csv:
+    These are csv files I retrieved directly from the dataset on Kaggle
+
+ModelEvaluation.csv:
+    This is the csv file containing all the predictions of my model, and all the data I used to test various thresholds
+
+aggregate.py:
+    This is a python file, that will read solar_wind.csv and labels.csv and process it into testing_data.csv and training_data.csv
+
+requirements.txt:
+    requirements for aggregate.py
+
